@@ -8,4 +8,4 @@ My changes are :
     - because use of CMAKE, all source files are moved on src subdirectory (it's a recommandation with this utility !), 
     - two generations : one with CodeBlocks (workspace or project CB provided), other with a simple batch used CMAKE (or basically Make, in the case where CMAKE don't work, CMAKE'generators non provided for old compilers or bug with CMAKE, like with application included resource file !!!).
 
-An 7z archive is provided with "all sources, documentation, build files", and tgz archive also with the last generation issued, but with the whole structure of application. You can reconstruct these, at all time, if you prefer or if too many bugs. 
+An 7z archive is provided with "all sources, documentation, build files", and tgz archive also with the last generation issued, but with the whole structure of application. You can reconstruct these, at all time, if you prefer or if too many bugs appears.
